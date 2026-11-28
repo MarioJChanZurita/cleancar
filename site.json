@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "language": "en",
+  "brand": {
+    "name": "CleanCar"
+  },
+  "theme": {
+    "accent": "blue"
+  },
+  "seo": {
+    "title": "CleanCar: Mobile Car Wash for Busy People",
+    "description": "CleanCar is a planned mobile car wash service for busy people who don’t have time to visit a car wash. Join the list to hear when it is ready."
+  },
+  "hero": {
+    "headline": "A mobile car wash for busy people",
+    "subheadline": "CleanCar is a planned mobile car wash service for people who don’t have time to go to a regular car wash. Sign up with your email to show interest and get updates.",
+    "ctaLabel": "Join the list"
+  },
+  "problem": {
+    "title": "Getting to a car wash takes time",
+    "body": "If your days are full, a trip to a regular car wash is easy to put off. CleanCar is an idea built for people who want a clean car without making that trip."
+  },
+  "benefits": {
+    "title": "What CleanCar aims to offer",
+    "items": [
+      {
+        "title": "Mobile car wash service",
+        "body": "The service is planned as a mobile car wash, so you don’t have to go to a regular car wash yourself."
+      },
+      {
+        "title": "Made for busy people",
+        "body": "CleanCar is meant for people with little free time who still want a clean car."
+      },
+      {
+        "title": "Simple, clear price",
+        "body": "The planned price is $50 per car wash."
+      }
+    ]
+  },
+  "steps": null,
+  "offer": {
+    "title": "Mobile car wash",
+    "price": "$50 per car wash",
+    "priceNote": "Nothing is charged when you sign up. You are only joining an email list.",
+    "includes": [
+      "Mobile car wash service",
+      "One car washed for each $50 wash"
+    ]
+  },
+  "faq": {
+    "title": "Common questions",
+    "items": [
+      {
+        "question": "Can I book a car wash today?",
+        "answer": "Not yet. CleanCar is still an idea. This page only collects emails from people who are interested."
+      },
+      {
+        "question": "How much will it cost?",
+        "answer": "The planned price is $50 per car wash. Nothing is charged when you sign up."
+      },
+      {
+        "question": "Where will CleanCar be available?",
+        "answer": "Service areas have not been decided yet. They will be announced to people on the list."
+      },
+      {
+        "question": "When will CleanCar start?",
+        "answer": "There is no start date yet. We will email you when there is news."
+      }
+    ]
+  },
+  "signup": {
+    "title": "Want a car wash that comes to you?",
+    "body": "Leave your email to show interest. We will write to you with updates about CleanCar. Signing up costs nothing.",
+    "buttonLabel": "Notify me"
+  },
+  "footer": {
+    "note": "CleanCar is an early idea. Signing up does not place an order or charge you."
+  }
+}
